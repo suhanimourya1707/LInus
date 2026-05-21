@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linus Care — Linus Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ══ GOLD RATE BAR ══ -->
+<div class="gold-rate-bar"><div class="gold-rate-inner"><div class="gr-label">🪙 Live Gold Rate</div><div class="gr-ticker-wrap"><div class="gr-ticker"><div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div><div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">22K</span><span class="gr-price">₹ 6,729/g</span><span class="gr-change up">▲ +0.7%</span></div><div class="gr-divider">|</div><div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div><div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">22K</span><span class="gr-price">$ 80.85/g</span><span class="gr-change dn">▼ -0.2%</span></div><div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div><div class="gr-divider">|</div><div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div></div></div></div></div>
+<!-- ══ HEADER ══ -->
+<header class="main-header"><div class="header-inner">
+  <a href="index.html" class="logo-wrap"><img src="images/logo.png" alt="Linus Jewelry" class="logo-img"><div class="logo-text"><h1>Linus Jewelry</h1><p>Premium Jewelry House</p></div></a>
+  <div class="search-wrap"><input type="text" id="srchIn" placeholder="Search necklaces, bangles, chains..."><span class="search-ico">🔍</span><div class="search-results" id="srchDrop"></div></div>
+  <div class="header-actions">
+    <div class="ha-item" onclick="window.location='stores.html'"><span class="ha-icon">🏪</span><span class="ha-label">Stores</span></div>
+    <div class="ha-item" onclick="alert('Wishlist Coming Soon!')"><span class="ha-icon">🤍</span><span class="ha-label">Wishlist</span><span class="badge">5</span></div>
+    <div class="ha-item" onclick="alert('Cart Coming Soon!')"><span class="ha-icon">🛒</span><span class="ha-label">Cart</span><span class="badge">3</span></div>
+    <div class="ha-item" onclick="openLogin()"><span class="ha-icon">👤</span><span class="ha-label">Account</span></div>
+  </div>
+</div></header>
+<!-- ══ NAV ══ -->
+<nav class="main-nav"><div class="nav-inner">
+  <a href="index.html" target="_blank"><span>Home</span></a>
+  <a href="women.html" target="_blank"><span>Women</span></a>
+  <a href="men.html" target="_blank"><span>Men</span></a>
+  <a href="necklaces.html" target="_blank"><span>Necklaces</span></a>
+  <a href="bracelets.html" target="_blank"><span>Bracelets</span></a>
+  <a href="e-commerce.html" target="_blank"><span>e-commerce</span></a>
+  <div class="nav-more-wrap">
+    <a href="#" class="nav-more-toggle" onclick="toggleMoreMenu(event)"><span>More at Linus ∧</span></a>
+    <div class="nav-more-dropdown" id="navMoreDropdown">
+      <a href="about.html" target="_blank">About Us</a>
+      <a href="media.html" target="_blank">Media Mentions</a>
+      <a href="partnerships.html" target="_blank">Corporate Partnerships</a>
+      <a href="jewelrycare.html" target="_blank">Jewelry Care</a>
+      <a href="Linuscare.html" target="_blank">Linus Care</a>
+      <a href="blogs.html" target="_blank">Linus Blogs</a>
+      <a href="faqs.html" target="_blank">Support &amp; FAQs</a>
+      <a href="chat.html" target="_blank">Chat with us</a>
+    </div>
+  </div>
+  <a href="contact.html" target="_blank"><span>Contact</span></a>
+</div></nav>
+<!-- ══ HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-emoji">⭐</div>
+  <p class="page-breadcrumb"><a href="index.html">Home</a> / Linus Care</p>
+  <h1><em>Linus Care</em></h1>
+  <p>Our quality promise, certifications & after-care support.</p>
+</div>
+<!-- ══ CONTENT ══ -->
+<section style="padding:70px 48px;background:#fff;max-width:1000px;margin:0 auto">
+  <div class="section-head"><p class="section-label">Our Commitment</p><h2 class="section-title">Linus Care</h2><div class="section-line"></div><p class="section-sub">Our quality promise and after-care commitment to every partner</p></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px">
+    <div style="text-align:center;background:#fff0f2;border-radius:10px;padding:28px"><span style="font-size:44px;display:block;margin-bottom:14px">🏅</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#1A1215;margin-bottom:8px">BIS Hallmark Certified</h3><p style="font-size:13px;color:#7A6068;line-height:1.7">Every piece comes with Bureau of Indian Standards hallmark certification ensuring purity and quality.</p></div>
+    <div style="text-align:center;background:#fff0f2;border-radius:10px;padding:28px"><span style="font-size:44px;display:block;margin-bottom:14px">🔄</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#1A1215;margin-bottom:8px">7-Day Returns</h3><p style="font-size:13px;color:#7A6068;line-height:1.7">Hassle-free returns within 7 days for manufacturing defects. We stand behind every piece we make.</p></div>
+    <div style="text-align:center;background:#fff0f2;border-radius:10px;padding:28px"><span style="font-size:44px;display:block;margin-bottom:14px">🤝</span><h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#1A1215;margin-bottom:8px">Dedicated Support</h3><p style="font-size:13px;color:#7A6068;line-height:1.7">Every e-commerce partner gets a dedicated account manager available via WhatsApp 24/7.</p></div>
+  </div>
+</section>
+<!-- ══ FOOTER ══ -->
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-brand"><h3>Linus Jewelry</h3><p>India's premier e-commerce jewelry manufacturer. Est. 2007.</p><div class="social-row"><button class="soc-btn soc-fb">f</button><button class="soc-btn soc-ig">📷</button><button class="soc-btn soc-yt">▶</button><button class="soc-btn soc-wa">💬</button></div></div>
+  <div class="footer-col"><h4>Collections</h4><a href="women.html">Women's Jewelry</a><a href="men.html">Men's Jewelry</a><a href="necklaces.html">Necklaces</a><a href="bracelets.html">Bracelets</a></div>
+  <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="stores.html">Our Stores</a><a href="e-commerce.html">e-commerce</a><a href="blogs.html">Linus Blogs</a></div>
+  <div class="footer-col"><h4>Support</h4><a href="faqs.html">Support &amp; FAQs</a><a href="chat.html">Chat with Us</a><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a></div>
+</div><div class="footer-bottom"><p>© 2025 Linus Jewelry. All rights reserved.</p><div style="display:flex;gap:20px"><a href="#">Privacy Policy</a><a href="#">Terms</a></div></div></footer>
+<!-- ══ FLOAT ══ -->
+<div class="float-wa">
+  <div class="float-wa-email" onclick="window.location='mailto:info@Linusjewelry.com'" style="position:relative">✉️<div class="float-tooltip">Email Us</div></div>
+  <div class="float-wa-main" onclick="window.open('https://wa.me/919876543210')" style="position:relative"><svg viewBox="0 0 48 48" width="30" height="30" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M24 4C13 4 4 13 4 24c0 3.6 1 7 2.7 9.9L4 44l10.4-2.7C17.1 43 20.4 44 24 44c11 0 20-9 20-20S35 4 24 4z"/><path fill="#25D366" d="M24 6.5C14.3 6.5 6.5 14.3 6.5 24c0 3.3.9 6.4 2.5 9.1l.3.5-1.8 6.5 6.7-1.7.5.3C17.4 40.3 20.6 41.5 24 41.5c9.7 0 17.5-7.8 17.5-17.5S33.7 6.5 24 6.5z"/><path fill="#fff" d="M19.6 15.5c-.4-.9-.8-.9-1.2-.9-.3 0-.7 0-1.1 0s-1 .1-1.5.7c-.5.5-2 2-2 4.8s2 5.6 2.3 6c.3.4 4 6.3 9.8 8.6 1.4.5 2.4.8 3.3 1 1.4.4 2.6.3 3.6.2 1.1-.2 3.4-1.4 3.9-2.7.5-1.3.5-2.5.3-2.7-.2-.2-.5-.4-1.1-.7s-3.4-1.7-3.9-1.9-1-.3-1.4.3-1.6 1.9-1.9 2.3c-.3.4-.7.4-1.2.2-.6-.3-2.4-.9-4.5-2.8-1.7-1.5-2.8-3.3-3.1-3.9-.3-.6 0-.9.2-1.2.3-.3.6-.7.8-1s.4-.5.5-.9.1-.7-.1-1c-.1-.4-1.2-3-1.7-4.2z"/></svg><div class="float-tooltip">WhatsApp Us</div></div>
+</div>
+<!-- ══ LOGIN MODAL ══ -->
+<div class="modal-overlay" id="loginOverlay"><div class="modal-box"><button class="modal-close" onclick="closeLogin()">×</button><div class="modal-header"><div class="modal-logo">Linus</div><h2>Welcome to Linus Jewelry</h2><p>e-commerce Portal</p></div><div class="modal-body"><div class="m-tabs"><button class="m-tab on" id="mTabLogin" onclick="mTab('Login')">Login</button><button class="m-tab" id="mTabReg" onclick="mTab('Reg')">Register</button></div><div class="m-panel on" id="mPanelLogin"><div class="m-grp"><label>Email</label><input type="email" placeholder="email@company.com"></div><div class="m-grp"><label>Password</label><input type="password" placeholder="Your password"></div><button class="m-submit" onclick="doLogin()">Login</button></div><div class="m-panel" id="mPanelReg"><div class="m-grp"><label>Company Name</label><input type="text" placeholder="Your Company Name"></div><div class="m-grp"><label>Email</label><input type="email" placeholder="email@company.com"></div><div class="m-grp"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div><button class="m-submit" onclick="doRegister()">Submit Registration</button></div><div class="m-divider"><span>or</span></div><button class="m-ghost" onclick="closeLogin()">Continue as Guest</button></div></div></div>
+<script src="script.js"></script>
+</body></html>

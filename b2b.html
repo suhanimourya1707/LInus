@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-commerce — Linus Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ GOLD RATE SCROLLING BAR ══════════ -->
+<div class="gold-rate-bar">
+  <div class="gold-rate-inner">
+    <div class="gr-label">🪙 Today's Gold Rate</div>
+    <div class="gr-ticker-wrap">
+      <div class="gr-ticker" id="grTicker">
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">22K</span><span class="gr-price">₹ 6,729/g</span><span class="gr-change up">▲ +0.7%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">18K</span><span class="gr-price">₹ 5,505/g</span><span class="gr-change up">▲ +0.6%</span></div>
+        <div class="gr-divider">|</div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">22K</span><span class="gr-price">$ 80.85/g</span><span class="gr-change dn">▼ -0.2%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">18K</span><span class="gr-price">$ 66.15/g</span><span class="gr-change up">▲ +0.3%</span></div>
+        <!-- duplicate for seamless loop -->
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">22K</span><span class="gr-price">₹ 6,729/g</span><span class="gr-change up">▲ +0.7%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">18K</span><span class="gr-price">₹ 5,505/g</span><span class="gr-change up">▲ +0.6%</span></div>
+        <div class="gr-divider">|</div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">22K</span><span class="gr-price">$ 80.85/g</span><span class="gr-change dn">▼ -0.2%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">18K</span><span class="gr-price">$ 66.15/g</span><span class="gr-change up">▲ +0.3%</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ MAIN HEADER ══════════ -->
+<header class="main-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-wrap">
+      
+      <div class="logo-text">
+        <h1>Linus Jewelry</h1>
+        <p>Premium Jewelry House</p>
+      </div>
+    </a>
+    <div class="search-wrap">
+      <input type="text" id="srchIn" placeholder="Search rings, necklaces, earrings...">
+      <span class="search-ico">🔍</span>
+      <div class="search-results" id="srchDrop"></div>
+    </div>
+    <div class="header-actions">
+      <div class="ha-item" onclick="alert('Wishlist Coming Soon!')">
+        <span class="ha-icon">🤍</span>
+        <span class="ha-label">Wishlist</span>
+        <span class="badge">5</span>
+      </div>
+      <div class="ha-item" onclick="alert('Cart Coming Soon!')">
+        <span class="ha-icon">🛒</span>
+        <span class="ha-label">Cart</span>
+        <span class="badge">3</span>
+      </div>
+      <div class="ha-item" onclick="openLogin()">
+        <span class="ha-icon">👤</span>
+        <span class="ha-label">Account</span>
+      </div>    </div></div>
+  </div>
+</header>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html" target="_blank"><span> Home</span></a>
+    <a href="women.html" target="_blank"><span> Women</span></a>
+    <a href="men.html" target="_blank"><span> Men</span></a>
+    <a href="necklaces.html" target="_blank"><span> Necklaces</span></a>
+    <a href="bracelets.html" target="_blank"><span> Bracelets</span></a>
+    <a href="e-commerce.html" target="_blank"><span>e-commerce</span></a>
+    <div class="nav-more-wrap">
+      <a href="#" class="nav-more-toggle" onclick="toggleMoreMenu(event)"><span>More at Linus </span></a>
+      <div class="nav-more-dropdown" id="navMoreDropdown">
+        <a href="about.html" target="_blank">About Us</a>
+        <a href="contact.html" target="_blank">Media Mentions</a>
+        <a href="contact.html" target="_blank">Corporate Partnerships</a>
+        <a href="contact.html" target="_blank">Jewelry Care</a>
+        <a href="contact.html" target="_blank">Linus Care</a>
+        <a href="contact.html" target="_blank">Linus Blogs</a>
+        <a href="contact.html" target="_blank">Support &amp; FAQs</a>
+        <a href="contact.html" target="_blank">Chat with us</a>
+      </div>
+    </div>
+    <a href="contact.html" target="_blank"><span> Contact</span></a>
+  </div>
+</nav>
+
+<!-- ══════════ PAGE HERO ══════════ -->
+<div class="page-hero">
+  <div class="page-hero-emoji"></div>
+  <p class="page-breadcrumb"><a href="index.html">Home</a> / e-commerce</p>
+  <h1>e-commerce <em>e-commerce</em></h1>
+  <p>Manufacturer-direct pricing · Custom MOQ · Pan-India delivery</p>
+</div>
+
+
+<!-- ══════════ e-commerce BENEFITS ══════════ -->
+<section class="e-commerce-sec">
+  <div class="e-commerce-inner">
+    <div class="section-head">
+      <p class="section-label">Complete Solutions</p>
+      <h2 class="section-title">e-commerce Partner Benefits</h2>
+      <div class="section-line"></div>
+      <p class="section-sub">Everything your jewelry business needs — in one trusted partner</p>
+    </div>
+    <div class="e-commerce-grid">
+      <div class="e-commerce-card reveal">
+        <h3>💰 Pricing & Terms</h3>
+        <ul>
+          <li>Competitive e-commerce pricing with volume discounts</li>
+          <li>Transparent MOQ — 10 to 200 pieces per SKU</li>
+          <li>Flexible payments: T/T, Net 30 for partners</li>
+          <li>Volume tiers — save more as you order more</li>
+          <li>No hidden fees — all-inclusive pricing</li>
+        </ul>
+      </div>
+      <div class="e-commerce-card reveal">
+        <h3>📦 Logistics & Delivery</h3>
+        <ul>
+          <li>Dispatch within 7–10 business days</li>
+          <li>Pan-India shipping with live tracking</li>
+          <li>Free shipping on orders above ₹10,000</li>
+          <li>Express shipping available on request</li>
+          <li>Secure, branded packaging options</li>
+        </ul>
+      </div>
+      <div class="e-commerce-card reveal">
+        <h3>🎨 Customisation</h3>
+        <ul>
+          <li>Private label and custom design services</li>
+          <li>Custom packaging and branding solutions</li>
+          <li>Design consultation with expert team</li>
+          <li>Sample development credited on bulk order</li>
+          <li>Exclusive patterns for key accounts</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ WHY CHOOSE US ══════════ -->
+<section class="why-sec">
+  <div style="max-width:1440px;margin:0 auto">
+    <div class="section-head" style="margin-bottom:50px">
+      <p class="section-label" style="color:var(--gold-light)">Our Promise</p>
+      <h2 class="section-title" style="color:#fff">Why Choose Linus Jewelry</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><span class="why-icon">✅</span><h3>Certified Authenticity</h3><p>All our jewelry comes with hallmark certification and authenticity guarantee. Strict quality control before every dispatch.</p></div>
+      <div class="why-card reveal"><span class="why-icon">🏭</span><h3>Direct Manufacturing</h3><p>As direct manufacturers, we eliminate middlemen and pass savings to you. Best e-commerce prices in the market.</p></div>
+      <div class="why-card reveal"><span class="why-icon">🎯</span><h3>Business-Focused</h3><p>Flexible payment terms, bulk discounts, custom packaging, and dedicated support for your growing business.</p></div>
+      <div class="why-card reveal"><span class="why-icon">📈</span><h3>Scalable Partnership</h3><p>Whether you're a small boutique or large retailer, we scale services to match your business size.</p></div>
+      <div class="why-card reveal"><span class="why-icon">🔄</span><h3>Easy Returns & Exchange</h3><p>Hassle-free policy within 7 days. We value long-term partnerships and ensure complete satisfaction.</p></div>
+      <div class="why-card reveal"><span class="why-icon">🌍</span><h3>Pan-India Network</h3><p>Strong distribution covering all major cities. Reliable logistics ensure safe and timely delivery every time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section class="faq-sec" id="faq">
+  <div class="faq-inner">
+    <div class="section-head">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">What is the minimum order quantity (MOQ)?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">MOQ varies by product — typically 10 sets for bridal pieces, 20–50 pcs for necklaces and kadas, and 100–200 pcs for earrings and small fashion items. Custom MOQ can be discussed for long-term partners.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">Do you offer custom jewelry design?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">Yes! We offer full custom design services — from concept sketches to final production. Sample charges apply but are credited on bulk orders above ₹50,000. Turnaround time for custom samples is 7–14 days.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">What payment methods do you accept?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">We accept NEFT/RTGS, UPI, PayTM, Google Pay, PhonePe, and bank transfers. For registered e-commerce partners, Net-30 payment terms are available after credit approval. We do not accept cash for orders above ₹5,000.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">How long does delivery take?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">Standard orders are dispatched within 7–10 business days. Express dispatch (2–3 days) is available at an additional charge. Delivery time after dispatch is 2–5 days depending on your location in India.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">What is your return and exchange policy?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">We offer a 7-day hassle-free return and exchange policy for manufacturing defects. Items must be unused and in original packaging. Transit damage claims must be raised within 48 hours of delivery with photos.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">Do you provide private label / white label services?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">Yes, we offer complete private label services including custom branding on packaging, tags, and certificates. Minimum order quantities apply for branded packaging. Contact our e-commerce team for details.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="doFAQ(this)">Can I visit your showroom?<span class="faq-chevron">+</span></div>
+      <div class="faq-a">Yes! Our showroom at Zaveri Bazaar, Mumbai is open Mon–Sat 10AM–7PM. For bulk buyers, we recommend scheduling an appointment to ensure dedicated attention. Our Pune manufacturing unit is open for visits by appointment only.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ PAYMENT METHODS ══════════ -->
+<section class="payment-sec">
+  <div class="payment-inner">
+    <div class="payment-title">Accepted Payment Methods</div>
+    <div class="payment-grid">
+
+      <!-- UPI -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 48 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="30" rx="4" fill="#fff"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="10" font-weight="800" font-family="Arial" fill="#5f259f">UPI</text>
+          <circle cx="8" cy="15" r="5" fill="#097939"/>
+          <circle cx="40" cy="15" r="5" fill="#ed752e"/>
+        </svg>
+        UPI
+      </div>
+
+      <!-- Paytm -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="30" rx="4" fill="#00baf2"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="10" font-weight="800" font-family="Arial" fill="#fff">Paytm</text>
+        </svg>
+        Paytm
+      </div>
+
+      <!-- Google Pay -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="30" rx="4" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+          <text x="4" y="20" font-size="14" font-weight="800" font-family="Arial">
+            <tspan fill="#4285f4">G</tspan><tspan fill="#ea4335">o</tspan><tspan fill="#fbbc05">o</tspan><tspan fill="#4285f4">g</tspan><tspan fill="#34a853">l</tspan><tspan fill="#ea4335">e</tspan>
+          </text>
+        </svg>
+        Google Pay
+      </div>
+
+      <!-- PhonePe -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="30" rx="4" fill="#5f259f"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="9" font-weight="800" font-family="Arial" fill="#fff">PhonePe</text>
+        </svg>
+        PhonePe
+      </div>
+
+      <!-- NEFT / RTGS -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="30" rx="4" fill="#1a3a6b"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="8" font-weight="700" font-family="Arial" fill="#fff">NEFT/RTGS</text>
+        </svg>
+        NEFT / RTGS
+      </div>
+
+      <!-- Razorpay -->
+      <div class="pay-item">
+        <svg width="32" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="30" rx="4" fill="#2d81f7"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="8.5" font-weight="800" font-family="Arial" fill="#fff">Razorpay</text>
+        </svg>
+        Razorpay
+      </div>
+
+      <!-- Visa -->
+      <div class="pay-item">
+        <svg width="52" height="20" viewBox="0 0 80 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="80" height="30" rx="4" fill="#1a1f71"/>
+          <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" font-size="16" font-weight="900" font-family="Arial" font-style="italic" fill="#fff" letter-spacing="1">VISA</text>
+        </svg>
+        Visa
+      </div>
+
+      <!-- Mastercard -->
+      <div class="pay-item">
+        <svg width="36" height="22" viewBox="0 0 55 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="17" r="14" fill="#eb001b"/>
+          <circle cx="35" cy="17" r="14" fill="#f79e1b"/>
+          <path d="M27.5 7.5a14 14 0 0 1 0 19 14 14 0 0 1 0-19z" fill="#ff5f00"/>
+        </svg>
+        Mastercard
+      </div>
+
+      <!-- COD -->
+      <div class="pay-item pay-cod-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="7" width="20" height="14" rx="2" fill="#e67e22"/>
+          <path d="M7 7V5a5 5 0 0 1 10 0v2" stroke="#e67e22" stroke-width="2" fill="none"/>
+          <circle cx="12" cy="14" r="2" fill="#fff"/>
+        </svg>
+        COD (Limited)
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Linus Jewelry</h3>
+      <p>India's premier e-commerce jewelry manufacturer and e-commercer. Premium designs, certified quality, and dedicated business support since 2007.</p>
+      <div class="social-row">
+        <button class="soc-btn soc-fb">f</button>
+        <button class="soc-btn soc-ig">📷</button>
+        <button class="soc-btn soc-yt">▶</button>
+        <button class="soc-btn soc-wa">💬</button>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <a href="women.html">Women's Jewelry</a>
+      <a href="men.html">Men's Jewelry</a>
+      <a href="necklaces.html">Necklaces</a>
+      <a href="bracelets.html">Bracelets</a>
+      <a href="women.html">Bangles & Bracelets</a>
+      <a href="women.html">Bridal Sets</a>
+    </div>
+    <div class="footer-col">
+      <h4>Business</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">e-commerce</a>
+      <a href="contact.html">Corporate Gifting</a>
+      <a href="contact.html">Custom Design</a>
+      <a href="contact.html">Private Label</a>
+      <a href="contact.html">Become a Partner</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Our Stores</a>
+      <a href="#">Track Order</a>
+      <a href="#">Returns Policy</a>
+      <a href="contact.html#faq">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Linus Jewelry. All rights reserved. GST No: XXXXXXXXXXXX</p>
+    <div style="display:flex;gap:20px">
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Shipping Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════ FLOATING BUTTONS ══════════ -->
+<div class="float-wa">
+  <div class="float-wa-email" onclick="window.location='mailto:info@Linusjewelry.com'" style="position:relative">
+    ✉️<div class="float-tooltip">Email Us</div>
+  </div>
+  <div class="float-wa-main" onclick="window.open('https://wa.me/919876543210')" style="position:relative">
+    <svg viewBox="0 0 48 48" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#fff" d="M24 4C13 4 4 13 4 24c0 3.6 1 7 2.7 9.9L4 44l10.4-2.7C17.1 43 20.4 44 24 44c11 0 20-9 20-20S35 4 24 4z"/>
+      <path fill="#25D366" d="M24 6.5C14.3 6.5 6.5 14.3 6.5 24c0 3.3.9 6.4 2.5 9.1l.3.5-1.8 6.5 6.7-1.7.5.3C17.4 40.3 20.6 41.5 24 41.5c9.7 0 17.5-7.8 17.5-17.5S33.7 6.5 24 6.5z"/>
+      <path fill="#fff" d="M19.6 15.5c-.4-.9-.8-.9-1.2-.9-.3 0-.7 0-1.1 0s-1 .1-1.5.7c-.5.5-2 2-2 4.8s2 5.6 2.3 6c.3.4 4 6.3 9.8 8.6 1.4.5 2.4.8 3.3 1 1.4.4 2.6.3 3.6.2 1.1-.2 3.4-1.4 3.9-2.7.5-1.3.5-2.5.3-2.7-.2-.2-.5-.4-1.1-.7s-3.4-1.7-3.9-1.9-1-.3-1.4.3-1.6 1.9-1.9 2.3c-.3.4-.7.4-1.2.2-.6-.3-2.4-.9-4.5-2.8-1.7-1.5-2.8-3.3-3.1-3.9-.3-.6 0-.9.2-1.2.3-.3.6-.7.8-1s.4-.5.5-.9.1-.7-.1-1c-.1-.4-1.2-3-1.7-4.2z"/>
+    </svg>
+    <div class="float-tooltip">WhatsApp Us</div>
+  </div>
+</div>
+
+<!-- ══════════ LOGIN MODAL ══════════ -->
+<div class="modal-overlay" id="loginOverlay">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeLogin()">×</button>
+    <div class="modal-header">
+      <div class="modal-logo">Linus</div>
+      <h2>Welcome to Linus Jewelry</h2>
+      <p>e-commerce Portal — Exclusive pricing & catalogues</p>
+    </div>
+    <div class="modal-body">
+      <div class="m-tabs">
+        <button class="m-tab on" id="mTabLogin" onclick="mTab('Login')">Login</button>
+        <button class="m-tab"    id="mTabReg"   onclick="mTab('Reg')">Register</button>
+      </div>
+      <div class="m-panel on" id="mPanelLogin">
+        <div class="m-grp"><label>Email / Company ID</label><input type="email" placeholder="email@company.com"></div>
+        <div class="m-grp"><label>Password</label><input type="password" placeholder="Your password"></div>
+        <button class="m-submit" onclick="doLogin()">Login to e-commerce Portal</button>
+        <div class="m-benefits" style="margin-top:18px">
+          <h5>🔒 Partner Benefits</h5>
+          <ul>
+            <li>e-commerce pricing & volume discounts</li>
+            <li>Full product catalogues (150+ pages)</li>
+            <li>Real-time inventory & lead times</li>
+            <li>Dedicated account manager</li>
+          </ul>
+        </div>
+      </div>
+      <div class="m-panel" id="mPanelReg">
+        <div class="m-grp"><label>Company Name</label><input type="text" placeholder="Your Company Name"></div>
+        <div class="m-grp"><label>Contact Person</label><input type="text" placeholder="Your Full Name"></div>
+        <div class="m-grp"><label>Email</label><input type="email" placeholder="email@company.com"></div>
+        <div class="m-grp"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="m-grp"><label>Business Type</label><select><option>Retailer</option><option>e-commercer</option><option>Boutique</option><option>Online Store</option><option>Other</option></select></div>
+        <button class="m-submit" onclick="doRegister()">Submit Registration</button>
+      </div>
+      <div class="m-divider"><span>or</span></div>
+      <button class="m-ghost" onclick="closeLogin()">Continue as Guest</button>
+    </div>
+  </div>
+</div>
+
+<!-- Note: No product modal needed on contact page -->
+<!-- We still need a dummy productModal div so script.js doesn't crash -->
+<div class="product-modal-overlay" id="productModal" style="display:none">
+  <div class="product-modal">
+    <div class="pm-img-side" id="pm-emoji"></div>
+    <div class="pm-info-side">
+      <span class="pm-badge" id="pm-badge"></span>
+      <h2 class="pm-name" id="pm-name"></h2>
+      <div class="pm-price" id="pm-price"></div>
+      <div class="pm-moq" id="pm-moq"></div>
+      <p class="pm-desc" id="pm-desc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

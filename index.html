@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linus Jewelry — Premium Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ GOLD RATE SCROLLING BAR ══════════ -->
+<div class="gold-rate-bar">
+  <div class="gold-rate-inner">
+    <div class="gr-label">🪙 Live Gold Rate</div>
+    <div class="gr-ticker-wrap">
+      <div class="gr-ticker" id="grTicker">
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">22K</span><span class="gr-price">₹ 6,729/g</span><span class="gr-change up">▲ +0.7%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">18K</span><span class="gr-price">₹ 5,505/g</span><span class="gr-change up">▲ +0.6%</span></div>
+        <div class="gr-divider">|</div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">22K</span><span class="gr-price">$ 80.85/g</span><span class="gr-change dn">▼ -0.2%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">18K</span><span class="gr-price">$ 66.15/g</span><span class="gr-change up">▲ +0.3%</span></div>
+        <!-- duplicate for seamless loop -->
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">24K</span><span class="gr-price">₹ 7,340/g</span><span class="gr-change up">▲ +0.9%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">22K</span><span class="gr-price">₹ 6,729/g</span><span class="gr-change up">▲ +0.7%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇮🇳</span><span class="gr-karat">18K</span><span class="gr-price">₹ 5,505/g</span><span class="gr-change up">▲ +0.6%</span></div>
+        <div class="gr-divider">|</div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">24K</span><span class="gr-price">$ 88.20/g</span><span class="gr-change up">▲ +0.5%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">22K</span><span class="gr-price">$ 80.85/g</span><span class="gr-change dn">▼ -0.2%</span></div>
+        <div class="gr-item"><span class="gr-flag">🇺🇸</span><span class="gr-karat">18K</span><span class="gr-price">$ 66.15/g</span><span class="gr-change up">▲ +0.3%</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ MAIN HEADER ══════════ -->
+<header class="main-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-wrap">
+      
+      <div class="logo-text">
+        <h1>Linus Jewelry</h1>
+        <p>Premium Jewelry</p>
+      </div>
+    </a>
+    <div class="search-wrap">
+      <input type="text" id="srchIn" placeholder="Search rings, necklaces, earrings...">
+      <span class="search-ico">🔍</span>
+      <div class="search-results" id="srchDrop"></div>
+    </div>
+    <div class="header-actions">
+      <div class="ha-item" onclick="window.location='stores.html'">
+        <span class="ha-icon">🏪</span>
+        <span class="ha-label">Stores</span>
+      </div>
+      <div class="ha-item" onclick="alert('Wishlist Coming Soon!')">
+        <span class="ha-icon">🤍</span>
+        <span class="ha-label">Wishlist</span>
+        <span class="badge">5</span>
+      </div>
+      <div class="ha-item" onclick="alert('Cart Coming Soon!')">
+        <span class="ha-icon">🛒</span>
+        <span class="ha-label">Cart</span>
+        <span class="badge">3</span>
+      </div>
+      <div class="ha-item" onclick="openLogin()">
+        <span class="ha-icon">👤</span>
+        <span class="ha-label">Account</span>
+      </div>    </div></div>
+  </div>
+</header>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html"><span> Home</span></a>
+    <a href="women.html"><span> Women</span></a>
+    <a href="men.html"><span> Men</span></a>
+    <a href="necklaces.html"><span> Necklaces</span></a>
+    <a href="bracelets.html"><span> Bracelets</span></a>
+    <a href="e-commerce.html"><span> e-commerce</span></a>
+    <div class="nav-more-wrap">
+      <a href="#" class="nav-more-toggle" onclick="toggleMoreMenu(event)"><span>More at Linus ∧</span></a>
+      <div class="nav-more-dropdown" id="navMoreDropdown">
+        <a href="about.html">About Us</a>
+        <a href="media.html">Media Mentions</a>
+        <a href="partnerships.html">Corporate Partnerships</a>
+        <a href="jewelrycare.html">Jewelry Care</a>
+        <a href="Linuscare.html">Linus Care</a>
+        <a href="blogs.html">Linus Blogs</a>
+        <a href="faqs.html">Support &amp; FAQs</a>
+        <a href="chat.html">Chat with us</a>
+      </div>
+    </div>
+    <a href="contact.html"><span>Contact</span></a>
+  </div>
+</nav>
+
+<!-- ══════════ HERO SLIDER ══════════ -->
+<section class="hero-slider" id="heroSlider">
+  <div class="slide active">
+    <div class="slide-bg sl1"></div>
+    <div class="slide-emoji"></div>
+    <div class="slide-content">
+      <span class="slide-tag">Love Collection</span>
+      <h2>Gift the <em>Perfect</em> Jewelry</h2>
+      <p>Curated gifts for every occasion — for him and for her.</p>
+      <a href="women.html" class="slide-cta">Explore Gifts →</a>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="slide-bg sl2"></div>
+    <div class="slide-emoji"></div>
+    <div class="slide-content">
+      <span class="slide-tag">e-commerce</span>
+      <h2>Grow Your <em>Business</em> With Us</h2>
+      <p>Manufacturer-direct pricing with no middlemen. MOQ from 10 pieces.</p>
+      <a href="contact.html" class="slide-cta">View e-commerce Catalogue →</a>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="slide-bg sl3"></div>
+    <div class="slide-emoji"></div>
+    <div class="slide-content">
+      <span class="slide-tag">Bridal Collection</span>
+      <h2><em>Timeless</em> Pieces For Your Special Day</h2>
+      <p>Exquisite bridal sets that make every moment unforgettable.</p>
+      <a href="necklaces.html" class="slide-cta">Explore Bridal →</a>
+    </div>
+  </div>
+  <button class="slide-arrow prev" id="slidePrev">‹</button>
+  <button class="slide-arrow next" id="slideNext">›</button>
+  <div class="slide-dots" id="slideDots">
+    <div class="sdot active" data-i="0"></div>
+    <div class="sdot" data-i="1"></div>
+    <div class="sdot" data-i="2"></div>
+  </div>
+</section>
+
+<!-- ══════════ TRUST STRIP ══════════ -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="t-card"><span class="t-ico"></span><div><h4>Pan-India Delivery</h4><p>Fast & secure across India</p></div></div>
+    <div class="t-card"><span class="t-ico"></span><div><h4>Hallmark Certified</h4><p>Authentic quality guaranteed</p></div></div>
+    <div class="t-card"><span class="t-ico"></span><div><h4>7-Day Easy Returns</h4><p>No questions asked</p></div></div>
+    <div class="t-card"><span class="t-ico"></span><div><h4>Dedicated e-commerce Support</h4><p>Account manager for every partner</p></div></div>
+  </div>
+</div>
+
+
+
+<!-- ══════════ CATEGORIES ══════════ -->
+<!-- Clicking each card navigates to the correct page -->
+<section class="cats-sec" id="categories">
+  <div class="cats-inner">
+    <div class="section-head">
+      <p class="section-label">Explore Collections</p>
+      <h2 class="section-title">Shop By Category</h2>
+      <div class="section-line"></div>
+      <p class="section-sub">Explore our extensive collection of premium jewelry</p>
+    </div>
+    <div class="cats-grid cats-grid-3">
+
+      <!-- Necklaces -->
+      <div class="cat-card reveal" onclick="window.location='necklaces.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-necklaces.png" alt="Necklaces"></div>
+        <span class="cat-count">800+ Designs</span>
+        <div class="cat-overlay"><h3>Necklaces</h3><p>Kundan, Polki & Modern Sets</p></div>
+      </div>
+
+      <!-- Bangles -->
+      <div class="cat-card reveal" onclick="window.location='bracelets.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-bangles.png" alt="Bangles"></div>
+        <span class="cat-count">400+ Designs</span>
+        <div class="cat-overlay"><h3>Bangles</h3><p>Traditional & Designer Bangles</p></div>
+      </div>
+
+      <!-- Bracelets -->
+      <div class="cat-card reveal" onclick="window.location='bracelets.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-bracelets.png" alt="Bracelets"></div>
+        <span class="cat-count">300+ Designs</span>
+        <div class="cat-overlay"><h3>Bracelets</h3><p>Fashion & Casual Bracelets</p></div>
+      </div>
+
+      <!-- Anklets -->
+      <div class="cat-card reveal" onclick="window.location='women.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-anklets.png" alt="Anklets"></div>
+        <span class="cat-count">200+ Designs</span>
+        <div class="cat-overlay"><h3>Anklets</h3><p>Traditional & Trendy Anklets</p></div>
+      </div>
+
+      <!-- Belly Chain -->
+      <div class="cat-card reveal" onclick="window.location='women.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-bellychain.png" alt="Belly Chains"></div>
+        <span class="cat-count">150+ Designs</span>
+        <div class="cat-overlay"><h3>Belly Chains</h3><p>Boho & Traditional Styles</p></div>
+      </div>
+
+      <!-- Chains -->
+      <div class="cat-card reveal" onclick="window.location='necklaces.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-chains.png" alt="Chains"></div>
+        <span class="cat-count">500+ Designs</span>
+        <div class="cat-overlay"><h3>Chains</h3><p>Gold, Silver & Plated — Male/Female</p></div>
+      </div>
+
+      <!-- Watch -->
+      <div class="cat-card reveal" onclick="window.location='men.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-watches.png" alt="Watches"></div>
+        <span class="cat-count">100+ Designs</span>
+        <div class="cat-overlay"><h3>Watches</h3><p>Fashion & Classic Timepieces</p></div>
+      </div>
+
+      <!-- Purse -->
+      <div class="cat-card reveal" onclick="window.location='women.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-purses.png" alt="Purses"></div>
+        <span class="cat-count">80+ Designs</span>
+        <div class="cat-overlay"><h3>Purses</h3><p>Ethnic & Fashion Purses</p></div>
+      </div>
+
+      <!-- Bridal -->
+      <div class="cat-card reveal" onclick="window.location='necklaces.html'">
+        <div class="cat-bg cat-bg-img"><img src="images/cat-bridal.png" alt="Bridal Collections"></div>
+        <span class="cat-count">Exclusive Sets</span>
+        <div class="cat-overlay"><h3>Bridal Collections</h3><p>Complete Bridal Jewelry Sets</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ══════════ FEATURES ══════════ -->
+<section class="features-sec" id="features">
+  <div class="features-inner">
+    <div class="section-head">
+      <p class="section-label">Why Linus Jewelry</p>
+      <h2 class="section-title">Built For Your Business Success</h2>
+      <div class="section-line"></div>
+      <p class="section-sub">Your trusted e-commerce jewelry partner for quality, reliability, and growth</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card reveal" onclick="openFeatModal('💎','Premium Quality','Certified authentic jewelry with hallmark guarantee','<ul><li>All jewelry is BIS hallmark certified</li><li>Strict quality control before every dispatch</li><li>In-house testing lab with certified gemologists</li><li>Certificate of authenticity with every order</li><li>0% tolerance on defective pieces — full replacement guaranteed</li></ul>')"><span class="feat-icon">💎</span><h3>Premium Quality</h3><p>Certified authentic jewelry with hallmark guarantee</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('📦','Bulk Orders','Flexible MOQ options with competitive e-commerce pricing','<ul><li>MOQ as low as 10 pieces per SKU</li><li>Volume discounts — the more you order, the more you save</li><li>Mix & match across designs in one order</li><li>Dedicated bulk order team for smooth processing</li><li>Flexible payment terms for registered partners</li></ul>')"><span class="feat-icon">📦</span><h3>Bulk Orders</h3><p>Flexible MOQ options with competitive e-commerce pricing</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('🚚','Pan-India Delivery','Secure packaging and timely delivery everywhere','<ul><li>Delivery across all 28 states and 8 union territories</li><li>Tamper-proof, branded packaging for every shipment</li><li>Real-time tracking with SMS & email updates</li><li>Free shipping on orders above ₹10,000</li><li>Express delivery available within 48–72 hours</li></ul>')"><span class="feat-icon">🚚</span><h3>Pan-India Delivery</h3><p>Secure packaging and timely delivery everywhere</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('🎨','Custom Designs','Bespoke manufacturing as per your specifications','<ul><li>Share your design or sketch — we manufacture it</li><li>Private label & white label services available</li><li>Custom packaging with your brand name & logo</li><li>Sample development within 7–10 working days</li><li>Sample cost credited on bulk orders above ₹50,000</li></ul>')"><span class="feat-icon">🎨</span><h3>Custom Designs</h3><p>Bespoke manufacturing as per your specifications</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('💰','Best Prices','Manufacturer-direct pricing with no middleman markup','<ul><li>Direct from factory — no distributor markups</li><li>Price match guarantee on bulk orders</li><li>Transparent pricing with no hidden charges</li><li>Special rates for long-term e-commerce partners</li><li>Seasonal offers and festival discount programmes</li></ul>')"><span class="feat-icon">💰</span><h3>Best Prices</h3><p>Manufacturer-direct pricing with no middleman markup</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('🔒','Secure Payments','Multiple options with invoice facility for businesses','<ul><li>Accepts UPI, NEFT, RTGS, Razorpay & cards</li><li>GST invoice provided for every order</li><li>Net-30 payment terms for approved e-commerce partners</li><li>100% secure payment gateway — PCI-DSS compliant</li><li>Partial payment & installment options available</li></ul>')"><span class="feat-icon">🔒</span><h3>Secure Payments</h3><p>Multiple options with invoice facility for businesses</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('⚡','Quick Turnaround','Production and dispatch within 7–10 business days','<ul><li>Standard orders dispatched in 7–10 working days</li><li>Express production available in 3–5 days (additional charges apply)</li><li>Real-time order status updates via WhatsApp</li><li>Dedicated production manager for bulk orders</li><li>Same-day dispatch for in-stock catalogue items</li></ul>')"><span class="feat-icon">⚡</span><h3>Quick Turnaround</h3><p>Production and dispatch within 7–10 business days</p><span class="feat-learn">Learn more →</span></div>
+
+      <div class="feat-card reveal" onclick="openFeatModal('🤝','24/7 Support','Dedicated account manager for all your needs','<ul><li>Dedicated account manager for every e-commerce partner</li><li>WhatsApp support available 24/7</li><li>Video call consultations for design and bulk orders</li><li>After-sales support for returns & exchanges</li><li>Multilingual support — Hindi, English & Telugu</li></ul>')"><span class="feat-icon">🤝</span><h3>24/7 Support</h3><p>Dedicated account manager for all your needs</p><span class="feat-learn">Learn more →</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ MID-PAGE PROMO BAR ══════════ -->
+<div class="promo-bar">
+  <div class="promo-track">
+    <span class="promo-item"><span class="promo-star">✦</span> 10% OFF On Orders Above $500</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Free Gift Wrapping On All Orders</span>
+    <span class="promo-item"><span class="promo-star">✦</span> New Arrivals Every Monday</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Corporate Gifting Solutions Available</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Extra 5% Off For Linus Club Members</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Same Day Dispatch For Orders Before 2PM</span>
+    <!-- duplicate -->
+    <span class="promo-item"><span class="promo-star">✦</span> 10% OFF On Orders Above $500</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Free Gift Wrapping On All Orders</span>
+    <span class="promo-item"><span class="promo-star">✦</span> New Arrivals Every Monday</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Corporate Gifting Solutions Available</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Extra 5% Off For Linus Club Members</span>
+    <span class="promo-item"><span class="promo-star">✦</span> Same Day Dispatch For Orders Before 2PM</span>
+  </div>
+</div>
+
+<!-- ══════════ FEATURED PRODUCTS ══════════ -->
+<section class="products-sec" id="products">
+  <div class="products-inner">
+    <div class="section-head">
+      <p class="section-label">Handpicked For You</p>
+      <h2 class="section-title">Featured Collections</h2>
+      <div class="section-line"></div>
+      <p class="section-sub">Curated designs for your business success</p>
+    </div>
+    <div class="products-grid">
+
+      <div class="prod-card reveal" onclick="openProductModal('Gold Plated Ring Set','MOQ: 50 pieces','','e-commerce','A beautiful set of gold-plated rings in assorted designs. Perfect for everyday wear and gifting. Available in multiple sizes.')">
+        <div class="prod-img"><span class="prod-badge">e-commerce</span><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Gold Plated Ring Set</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 50 pieces</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Kundan Necklace Set','MOQ: 20 sets','','TRENDING','Exquisite Kundan necklace set with matching earrings. Traditional craftsmanship meets modern elegance. Ideal for bridal & festive occasions.')">
+        <div class="prod-img"><span class="prod-badge">TRENDING</span><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Kundan Necklace Set</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 20 sets</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('American Diamond Earrings',,'MOQ: 100 pairs','','NEW','Sparkling American Diamond earrings in jhumka and drop styles. Premium AAA-grade stones. Nickel-free and hypoallergenic.')">
+        <div class="prod-img"><span class="prod-badge">NEW</span><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>American Diamond Earrings</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 100 pairs</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Designer Bangle Set','MOQ: 30 sets','','BESTSELLER','Hand-crafted designer bangle sets with intricate patterns. Available in gold and silver finishes. Set of 4 or 6 bangles.')">
+        <div class="prod-img"><span class="prod-badge">BESTSELLER</span><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Designer Bangle Set</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 30 sets</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Silver Chain Collection','MOQ: 50 pieces','','NEW ARRIVAL','Premium 925 sterling silver chains in multiple lengths and styles. Box chain, rope chain & figaro variants available.')">
+        <div class="prod-img"><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Silver Chain Collection</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 50 pieces</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Traditional Anklets','MOQ: 40 pairs','','POPULAR','Intricately designed traditional anklets with bells and charms. Adjustable size. Available in silver & gold plated finishes.')">
+        <div class="prod-img"><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Traditional Anklets</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 40 pairs</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Bridal Collection Set','MOQ: 10 sets','','EXCLUSIVE','Complete bridal set including necklace, earrings, maang tikka, and bangles. Customisation available. Perfect for bridal boutiques.')">
+        <div class="prod-img"><span class="prod-badge">EXCLUSIVE</span><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Bridal Collection Set</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 10 sets</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+      <div class="prod-card reveal" onclick="openProductModal('Fashion Jewelry Mix','MOQ: 200 pieces','','MIX LOT','Trendy fashion jewelry assortment with a variety of styles. Great for retail stores. Each lot has 200+ assorted pieces.')">
+        <div class="prod-img"><span class="prod-wish">🤍</span></div>
+        <div class="prod-info"><h4>Fashion Jewelry Mix</h4><div class="prod-price"></div><div class="prod-moq">MOQ: 200 pieces</div><button class="prod-btn" onclick="event.stopPropagation();jumpContact()">Send Inquiry</button></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA BANNER ══════════ -->
+<section class="cta-sec">
+  <div class="cta-inner">
+    <h2>Ready to Partner With Us?</h2>
+    <p>Join 2,000+ businesses who trust Linus Jewelry for their jewelry sourcing needs.</p>
+    <div class="cta-btns">
+      <button class="cta-btn-gold" onclick="window.open('Linus-catalogue.pdf')">📋 Get e-commerce Catalogue</button>
+      <button class="cta-btn-out" onclick="window.open('https://wa.me/919876543210')">💬 WhatsApp Us Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT PREVIEW ══════════ -->
+<section class="contact-sec" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <h2>Let's Start a Conversation</h2>
+      <p>Whether you're a retailer, boutique owner, or corporate buyer — we have the right jewelry solution for you.</p>
+      <div class="c-detail">
+        <div class="c-ico-wrap"></div>
+        <div class="c-detail-text"><h4>Call / WhatsApp</h4><a href="tel:+919876543210">+91 98765 43210</a></div>
+      </div>
+      <div class="c-detail">
+        <div class="c-ico-wrap">✉️</div>
+        <div class="c-detail-text"><h4>Email Us</h4><a href="/cdn-cgi/l/email-protection#f69f989099b6949c9c9381939a9a93848fd895999b"><span class="__cf_email__" data-cfemail="2940474f46694b43434c5e4c45454c5b50074a4644">[email&#160;protected]</span></a></div>
+      </div>
+      <div class="c-detail">
+        <div class="c-ico-wrap">📍</div>
+        <div class="c-detail-text"><h4>Visit Us</h4><p>Linus Jewelry House, Zaveri Bazaar, Mumbai – 400 002</p></div>
+      </div>
+      <div class="contact-ctas">
+        <button class="c-cta wa" onclick="window.open('https://wa.me/919876543210')">💬 WhatsApp</button>
+        <button class="c-cta em" onclick="window.location='mailto:info@Linusjewelry.com'">✉️ Email</button>
+        <button class="c-cta em" onclick="window.location='contact.html'" style="background:var(--dark)">📄 Full Contact Page</button>
+      </div>
+    </div>
+    <div class="contact-form-card">
+      <h3>Send Us a Message</h3>
+      <form onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Your first name" required></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Your last name" required></div>
+        </div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="email@company.com" required></div>
+        <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your requirement..."></textarea></div>
+        <button type="submit" class="form-submit">🚀 Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Linus Jewelry</h3>
+      <p>India's premier e-commerce jewelry manufacturer and e-commercer. Premium designs, certified quality, and dedicated business support since 2007.</p>
+      <div class="social-row">
+        <button class="soc-btn soc-fb" onclick="window.open('https://www.facebook.com/Linusjewelrye-commerce')" title="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </button>
+        <button class="soc-btn soc-ig" onclick="window.open('https://www.instagram.com/Linusjewelrye-commerce/')" title="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </button>
+        <button class="soc-btn soc-yt" onclick="window.open('https://youtube.com/@Linusjewelrye-commerce?si=UT7lfBtidatReqsE')" title="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+        </button>
+        <button class="soc-btn soc-wa" onclick="window.open('https://wa.me/919876543210')" title="WhatsApp">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <a href="women.html">Women's Jewelry</a>
+      <a href="men.html">Men's Jewelry</a>
+      <a href="necklaces.html">Necklaces</a>
+      <a href="bracelets.html">Bracelets</a>
+      <a href="women.html">Bangles & Bracelets</a>
+      <a href="women.html">Bridal Sets</a>
+    </div>
+    <div class="footer-col">
+      <h4>Business</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">e-commerce</a>
+      <a href="contact.html">Corporate Gifting</a>
+      <a href="contact.html">Custom Design</a>
+      <a href="contact.html">Private Label</a>
+      <a href="contact.html">Become a Partner</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Our Stores</a>
+      <a href="#">Track Order</a>
+      <a href="#">Returns Policy</a>
+      <a href="#">Blog & Journal</a>
+      <a href="contact.html">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Linus Jewelry. All rights reserved. GST No: XXXXXXXXXXXX</p>
+    <div style="display:flex;gap:20px">
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Shipping Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════ FLOATING BUTTONS ══════════ -->
+<div class="float-wa">
+  <div class="float-wa-email" onclick="window.location='mailto:info@Linusjewelry.com'" style="position:relative">
+    ✉️<div class="float-tooltip">Email Us</div>
+  </div>
+  <div class="float-wa-main" onclick="window.open('https://wa.me/919876543210')" style="position:relative">
+    <svg viewBox="0 0 48 48" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#fff" d="M24 4C13 4 4 13 4 24c0 3.6 1 7 2.7 9.9L4 44l10.4-2.7C17.1 43 20.4 44 24 44c11 0 20-9 20-20S35 4 24 4z"/>
+      <path fill="#25D366" d="M24 6.5C14.3 6.5 6.5 14.3 6.5 24c0 3.3.9 6.4 2.5 9.1l.3.5-1.8 6.5 6.7-1.7.5.3C17.4 40.3 20.6 41.5 24 41.5c9.7 0 17.5-7.8 17.5-17.5S33.7 6.5 24 6.5z"/>
+      <path fill="#fff" d="M19.6 15.5c-.4-.9-.8-.9-1.2-.9-.3 0-.7 0-1.1 0s-1 .1-1.5.7c-.5.5-2 2-2 4.8s2 5.6 2.3 6c.3.4 4 6.3 9.8 8.6 1.4.5 2.4.8 3.3 1 1.4.4 2.6.3 3.6.2 1.1-.2 3.4-1.4 3.9-2.7.5-1.3.5-2.5.3-2.7-.2-.2-.5-.4-1.1-.7s-3.4-1.7-3.9-1.9-1-.3-1.4.3-1.6 1.9-1.9 2.3c-.3.4-.7.4-1.2.2-.6-.3-2.4-.9-4.5-2.8-1.7-1.5-2.8-3.3-3.1-3.9-.3-.6 0-.9.2-1.2.3-.3.6-.7.8-1s.4-.5.5-.9.1-.7-.1-1c-.1-.4-1.2-3-1.7-4.2z"/>
+    </svg>
+    <div class="float-tooltip">WhatsApp Us</div>
+  </div>
+</div>
+
+<!-- ══════════ PRODUCT MODAL ══════════ -->
+<div class="product-modal-overlay" id="productModal">
+  <div class="product-modal">
+    <button class="pm-close" onclick="closeProductModal()">×</button>
+    <div class="pm-img-side" id="pm-emoji"></div>
+    <div class="pm-info-side">
+      <span class="pm-badge" id="pm-badge">e-commerce</span>
+      <h2 class="pm-name" id="pm-name">Product Name</h2>
+      <div class="pm-price" id="pm-price">₹000</div>
+      <div class="pm-moq"  id="pm-moq">MOQ: —</div>
+      <p class="pm-desc"   id="pm-desc">Description goes here.</p>
+      <button class="pm-add-btn" onclick="addToCart()">🛒 Add to Cart / Send Inquiry</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ LOGIN MODAL ══════════ -->
+<div class="modal-overlay" id="loginOverlay">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeLogin()">×</button>
+    <div class="modal-header">
+      <div class="modal-logo">Linus</div>
+      <h2>Welcome to Linus Jewelry</h2>
+      <p>e-commerce Portal — Exclusive pricing & catalogues</p>
+    </div>
+    <div class="modal-body">
+      <div class="m-tabs">
+        <button class="m-tab on" id="mTabLogin" onclick="mTab('Login')">Login</button>
+        <button class="m-tab"    id="mTabReg"   onclick="mTab('Reg')">Register</button>
+      </div>
+      <div class="m-panel on" id="mPanelLogin">
+        <div class="m-grp"><label>Email / Company ID</label><input type="email" placeholder="email@company.com"></div>
+        <div class="m-grp"><label>Password</label><input type="password" placeholder="Your password"></div>
+        <button class="m-submit" onclick="doLogin()">Login to e-commerce Portal</button>
+        <div class="m-benefits" style="margin-top:18px">
+          <h5>🔒 Partner Benefits</h5>
+          <ul>
+            <li>e-commerce pricing & volume discounts</li>
+            <li>Full product catalogues (150+ pages)</li>
+            <li>Real-time inventory & lead times</li>
+            <li>Dedicated account manager</li>
+          </ul>
+        </div>
+      </div>
+      <div class="m-panel" id="mPanelReg">
+        <div class="m-grp"><label>Company Name</label><input type="text" placeholder="Your Company Name"></div>
+        <div class="m-grp"><label>Contact Person</label><input type="text" placeholder="Your Full Name"></div>
+        <div class="m-grp"><label>Email</label><input type="email" placeholder="email@company.com"></div>
+        <div class="m-grp"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+        <div class="m-grp"><label>Business Type</label><select><option>Retailer</option><option>e-commercer</option><option>Boutique</option><option>Online Store</option><option>Other</option></select></div>
+        <button class="m-submit" onclick="doRegister()">Submit Registration</button>
+      </div>
+      <div class="m-divider"><span>or</span></div>
+      <button class="m-ghost" onclick="closeLogin()">Continue as Guest</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ FEATURE MODAL ══════════ -->
+<div class="feat-modal-overlay" id="featModal" onclick="closeFeatModal()">
+  <div class="feat-modal" onclick="event.stopPropagation()">
+    <button class="feat-modal-close" onclick="closeFeatModal()">×</button>
+    <div class="feat-modal-icon" id="featModalIcon">💎</div>
+    <h2 class="feat-modal-title" id="featModalTitle">Title</h2>
+    <p class="feat-modal-sub" id="featModalSub">Subtitle</p>
+    <div class="feat-modal-body" id="featModalBody"></div>
+    <button class="feat-modal-cta" onclick="closeFeatModal();openContactPopup()">📞 Get In Touch</button>
+  </div>
+</div>
+
+<!-- ══════════ CONTACT POPUP MODAL ══════════ -->
+<div class="contact-popup-overlay" id="contactPopup" onclick="closeContactPopup()">
+  <div class="contact-popup" onclick="event.stopPropagation()">
+    <button class="contact-popup-close" onclick="closeContactPopup()">×</button>
+    <h2>📞 Get In Touch</h2>
+    <p>Our team will get back to you within 24 hours.</p>
+    <form onsubmit="submitContactPopup(event)">
+      <div class="cp-row">
+        <div class="cp-group"><label>Your Name</label><input type="text" placeholder="Full name" required></div>
+        <div class="cp-group"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX" required></div>
+      </div>
+      <div class="cp-group"><label>Email</label><input type="email" placeholder="email@company.com" required></div>
+      <div class="cp-group"><label>Message</label><textarea placeholder="Tell us about your requirement..." rows="3"></textarea></div>
+      <button type="submit" class="cp-submit">🚀 Send Message</button>
+    </form>
+    <div class="cp-divider"><span>or reach us directly</span></div>
+    <div class="cp-quick">
+      <button onclick="window.open('https://wa.me/919876543210')" class="cp-wa">💬 WhatsApp Us</button>
+      <button onclick="window.location='mailto:info@Linusjewelry.com'" class="cp-em">✉️ Email Us</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
